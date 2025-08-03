@@ -1,0 +1,31 @@
+.contact1 {
+    background-image: url(./phone-classic.svg);
+    width: 500px;
+    height: 500px;
+    background-repeat: no-repeat;
+    background-color: rgba(255,255,255, 0.5);
+    border: black solid 2px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    font-size: 30px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.contact2 {
+    background-image: url(./email-heart-outline.svg);
+    width: 500px;
+    height: 500px;
+    background-repeat: no-repeat;
+    background-color: rgba(255,255,255, 0.5);
+    border: black solid 2px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    font-size: 30px;
+    font-family: 'Courier New', Courier, monospace;
+}

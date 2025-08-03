@@ -1,0 +1,178 @@
+body {
+    margin: 0;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 20vh;
+    background-color: beige;
+    background-image: url(davey-gravy-krsKfCC1lYw-unsplash.jpg);
+    background-size: cover;
+    background-position: 100% 13%;
+}
+
+#content {
+    height: 100vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: ivory;
+    background-image: url(davey-gravy-krsKfCC1lYw-unsplash.jpg);
+    background-size: cover;
+    background-position: bottom;
+}
+
+.bicon {
+    background-image: url(pancakes.png);
+    height: 100px;
+    width: 100px;
+    background-size: cover;
+    position: relative;
+    left: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.bispan {
+    background-color: rgba(0, 0, 0, 0.7);
+    color: azure;
+}
+
+.tel {
+    background-image: url(phone-ring-outline.svg);
+    height: 85px;
+    width: 85px;
+    background-size: cover;
+    position: relative;
+    right: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    font-size: 15px;
+    font-weight: bold;
+    align-items: center;
+}
+
+.telspan {
+    background-color: rgba(0, 0, 0, 0.7);
+    color: azure;
+}
+
+.telspan:hover {
+    background-color: rgba(255,255,255, 0.7);
+    color: black;
+}
+
+.bexp {
+    background-color: rgba(255,255,255, 0.5);
+    border: black solid 2px;
+    border-radius: 10px;
+    display: grid;
+    grid-template-rows: repeat(3, 1fr);
+    width: 300px;
+    height: 300px;
+}
+
+.rvbox {
+    background-color: rgba(255,255,255, 0.5);
+    border: black solid 2px;
+    border-radius: 10px;
+    display: grid;
+    grid-template-rows: repeat(3, 1fr);
+    width: 600px;
+    height: 500px;
+}
+
+.qbox {
+    background-color: rgba(255,255,255, 0.5);
+    border: black solid 2px;
+    border-radius: 10px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    width: 300px;
+    height: 300px;
+}
+
+.bExp1, .bExp2, .bExp3 {
+    display: flex;
+}
+
+.bExp1 > p, .bExp2 > P, .bExp3 > p {
+    width: 200px;
+    font-size: 20px;
+}
+
+.bExp1 > div, .bExp2 > div, .bExp3 > div {
+    width: 100px;
+}
+
+.bExp1 > div {
+    background-image: url(pngimg.com\ -\ breakfast_PNG39.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.bExp2 > div {
+    background-image: url(ChatGPT\ Image\ Aug\ 1\,\ 2025\,\ 01_34_01\ PM.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.bExp3 > div {
+    background-image: url(ChatGPT\ Image\ Aug\ 1\,\ 2025\,\ 01_40_39\ PM.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.rv1, .rv2, .rv3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+
+.rv1 > span, .rv2 > span, .rv3 > span {
+    align-self: flex-end;
+    margin: 5px;
+}
+
+.rvdiv1, .rvdiv2, .rvdiv3 {
+    margin: 10px;
+}
+
+.qbox > div {
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: center;
+}
+
+.qdiv1 {
+    background-image: url(sprout-outline.svg);
+}
+
+.qdiv2 {
+    background-image: url(heart-circle-outline.svg);
+}
+
+.qdiv3 {
+    background-image: url(hand-heart-outline.svg);
+}
+
+.qdiv4 {
+    background-image: url(bullseye-arrow.svg);
+}
+.qdiv1 > p, .qdiv2 > p, .qdiv3 > p, .qdiv4 > p {
+    background-color: rgba(0, 0, 0, 0.7);
+    color: azure;
+}
